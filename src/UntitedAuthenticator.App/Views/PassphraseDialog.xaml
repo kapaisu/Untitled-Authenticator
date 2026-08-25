@@ -1,0 +1,40 @@
+<Window x:Class="UntitedAuthenticator.App.Views.PassphraseDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Passphrase"
+        Width="380" SizeToContent="Height"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize"
+        Background="{StaticResource CardBg}"
+        FontFamily="{StaticResource FontFamilyBase}">
+    <Border Margin="4" Background="White" CornerRadius="12"
+            BorderBrush="#DDDFE2" BorderThickness="1" Padding="22">
+        <StackPanel>
+            <TextBlock x:Name="TitleText" Text="Enter passphrase" FontSize="16" FontWeight="SemiBold" />
+            <TextBlock x:Name="SubText" Foreground="{StaticResource MutedText}" FontSize="11"
+                       Margin="0,5,0,0" TextWrapping="Wrap"
+                       Text="This passphrase protects your backup. Store it somewhere safe."/>
+
+            <TextBlock Style="{StaticResource FormLabel}" Text="Passphrase" />
+            <PasswordBox x:Name="PwInput" Height="38" Padding="10,0"
+                         FontFamily="{StaticResource FontFamilyBase}" FontSize="13"
+                         VerticalContentAlignment="Center" />
+
+            <StackPanel x:Name="ConfirmRow">
+                <TextBlock Style="{StaticResource FormLabel}" Text="Confirm passphrase" />
+                <PasswordBox x:Name="PwConfirm" Height="38" Padding="10,0"
+                             FontFamily="{StaticResource FontFamilyBase}" FontSize="13"
+                             VerticalContentAlignment="Center" />
+            </StackPanel>
+
+            <TextBlock x:Name="ErrorText" Foreground="#C0392B" FontSize="11"
+                       Margin="0,12,0,0" TextWrapping="Wrap" MinHeight="14" />
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,18,0,0">
+                <Button Style="{StaticResource GhostButton}" Content="Cancel" Click="OnCancel" />
+                <Button Style="{StaticResource PrimaryButton}" Content="OK"
+                        Margin="8,0,0,0" Click="OnOk" IsDefault="True" />
+            </StackPanel>
+        </StackPanel>
+    </Border>
+</Window>

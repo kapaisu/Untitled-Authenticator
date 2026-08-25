@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/UntitedAuthenticator.App/UntitedAuthenticator.App.csproj" />
+    <Project Path="src/UntitedAuthenticator.Tests/UntitedAuthenticator.Tests.csproj" />
+  </Folder>
+</Solution>
